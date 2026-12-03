@@ -1,0 +1,9 @@
+@"
+*.mp4
+*.zip
+.venv/
+node_modules/
+**/__pycache__/
+*.pyc
+.env
+"@ | Add-Content -Path .gitignore -Encoding utf8

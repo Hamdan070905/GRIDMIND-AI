@@ -1,0 +1,43 @@
+{
+  "run_id": "ppo_xgboost_safe_ts41",
+  "variant": "ppo_xgboost_safe",
+  "train_seed": 41,
+  "validation_seeds": [
+    5000,
+    5001,
+    5002,
+    5003,
+    5004
+  ],
+  "timesteps_target": 1001472,
+  "timesteps_completed": 1002464,
+  "status": "COMPLETED",
+  "n_envs": 4,
+  "device": "cpu",
+  "lr": 0.0003,
+  "n_steps": 512,
+  "batch_size": 256,
+  "gamma": 0.99,
+  "ent_coef": 0.005,
+  "net": [
+    64,
+    64
+  ],
+  "norm_obs": true,
+  "norm_reward": false,
+  "wall_seconds": 634.4,
+  "best_validation_reward": -37.554704799999996,
+  "last_train_episode_reward_mean": -28.946473850000004,
+  "model_dir": "models\\phase6_stage4\\ppo_xgboost_safe_ts41",
+  "diagnostics": {
+    "inactive_battery_rate": 0.014184356778425656,
+    "saturated_battery_rate": 0.6876594387755102,
+    "battery_action_mean": 0.5360135521675417,
+    "battery_action_std": 1.7026138273889677,
+    "flex_action_mean": 0.7999322276258198,
+    "flex_action_std": 1.2334562710701724,
+    "collapse_detected": false,
+    "collapse_reasons": []
+  },
+  "resumed_from": "models/phase6_stage4/ppo_xgboost_safe_ts41/ckpt_300000_steps.zip"
+}

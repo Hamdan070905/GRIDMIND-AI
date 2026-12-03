@@ -1,0 +1,13 @@
+run_id,variant,train_seed,validation_seeds,timesteps,n_envs,device,lr,n_steps,batch_size,gamma,ent_coef,net,wall_seconds,best_validation_reward,last_train_episode_reward_mean,model_dir
+ppo_forecast_safe_ts11,ppo_forecast_safe,11,"[5000, 5001, 5002, 5003, 5004]",512,4,cpu,0.0003,256,256,0.99,0.005,"[64, 64]",2.1,-45.4877234,-106.42748074999999,models\phase5_corrected\ppo_forecast_safe_ts11
+ppo_forecast_safe_ts22,ppo_forecast_safe,22,"[5000, 5001, 5002, 5003, 5004]",200000,4,cpu,0.0003,512,256,0.99,0.005,"[64, 64]",57.9,-40.298762999999994,-37.67039535999999,models\phase5_corrected\ppo_forecast_safe_ts22
+ppo_forecast_safe_ts33,ppo_forecast_safe,33,"[5000, 5001, 5002, 5003, 5004]",200000,4,cpu,0.0003,512,256,0.99,0.005,"[64, 64]",56.9,-45.5890476,-43.31420513000001,models\phase5_corrected\ppo_forecast_safe_ts33
+ppo_forecast_ts11,ppo_forecast,11,"[5000, 5001, 5002, 5003, 5004]",200000,4,cpu,0.0003,512,256,0.99,0.005,"[64, 64]",55.3,-45.760978,-44.37634790999999,models\phase5_corrected\ppo_forecast_ts11
+ppo_forecast_ts22,ppo_forecast,22,"[5000, 5001, 5002, 5003, 5004]",200000,4,cpu,0.0003,512,256,0.99,0.005,"[64, 64]",55.6,-43.3400944,-38.41227147,models\phase5_corrected\ppo_forecast_ts22
+ppo_forecast_ts33,ppo_forecast,33,"[5000, 5001, 5002, 5003, 5004]",200000,4,cpu,0.0003,512,256,0.99,0.005,"[64, 64]",55.1,-39.9305106,-38.64367297,models\phase5_corrected\ppo_forecast_ts33
+ppo_safe_ts11,ppo_safe,11,"[5000, 5001, 5002, 5003, 5004]",200000,4,cpu,0.0003,512,256,0.99,0.005,"[64, 64]",55.9,-45.704729199999996,-43.348061720000004,models\phase5_corrected\ppo_safe_ts11
+ppo_safe_ts22,ppo_safe,22,"[5000, 5001, 5002, 5003, 5004]",200000,4,cpu,0.0003,512,256,0.99,0.005,"[64, 64]",58.2,-40.4128988,-35.212589189999996,models\phase5_corrected\ppo_safe_ts22
+ppo_safe_ts33,ppo_safe,33,"[5000, 5001, 5002, 5003, 5004]",200000,4,cpu,0.0003,512,256,0.99,0.005,"[64, 64]",62.8,-45.6084128,-40.851269509999995,models\phase5_corrected\ppo_safe_ts33
+ppo_ts11,ppo,11,"[5000, 5001, 5002, 5003, 5004]",200000,4,cpu,0.0003,512,256,0.99,0.005,"[64, 64]",62.3,-45.760978,-43.643353190000006,models\phase5_corrected\ppo_ts11
+ppo_ts22,ppo,22,"[5000, 5001, 5002, 5003, 5004]",200000,4,cpu,0.0003,512,256,0.99,0.005,"[64, 64]",55.8,-43.266562199999996,-37.17086924,models\phase5_corrected\ppo_ts22
+ppo_ts33,ppo,33,"[5000, 5001, 5002, 5003, 5004]",200000,4,cpu,0.0003,512,256,0.99,0.005,"[64, 64]",55.9,-40.1718548,-37.4345503,models\phase5_corrected\ppo_ts33

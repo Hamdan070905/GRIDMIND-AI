@@ -1,0 +1,43 @@
+{
+  "run_id": "ppo_xgboost_safe_ts43",
+  "variant": "ppo_xgboost_safe",
+  "train_seed": 43,
+  "validation_seeds": [
+    5000,
+    5001,
+    5002,
+    5003,
+    5004
+  ],
+  "timesteps_target": 1001472,
+  "timesteps_completed": 1001472,
+  "status": "COMPLETED",
+  "n_envs": 4,
+  "device": "cpu",
+  "lr": 0.0003,
+  "n_steps": 512,
+  "batch_size": 256,
+  "gamma": 0.99,
+  "ent_coef": 0.005,
+  "net": [
+    64,
+    64
+  ],
+  "norm_obs": true,
+  "norm_reward": false,
+  "wall_seconds": 635.8,
+  "best_validation_reward": -39.7134916,
+  "last_train_episode_reward_mean": -37.142650759999995,
+  "model_dir": "models\\phase6_stage4\\ppo_xgboost_safe_ts43",
+  "diagnostics": {
+    "inactive_battery_rate": 0.02607262110173824,
+    "saturated_battery_rate": 0.4896781936988753,
+    "battery_action_mean": 0.6054492840210081,
+    "battery_action_std": 1.0300099715062634,
+    "flex_action_mean": 0.7338650292041391,
+    "flex_action_std": 0.8597259834523803,
+    "collapse_detected": false,
+    "collapse_reasons": []
+  },
+  "resumed_from": null
+}

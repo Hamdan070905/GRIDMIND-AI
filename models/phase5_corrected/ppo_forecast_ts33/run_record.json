@@ -1,0 +1,28 @@
+{
+ "run_id": "ppo_forecast_ts33",
+ "variant": "ppo_forecast",
+ "train_seed": 33,
+ "validation_seeds": [
+  5000,
+  5001,
+  5002,
+  5003,
+  5004
+ ],
+ "timesteps": 200000,
+ "n_envs": 4,
+ "device": "cpu",
+ "lr": 0.0003,
+ "n_steps": 512,
+ "batch_size": 256,
+ "gamma": 0.99,
+ "ent_coef": 0.005,
+ "net": [
+  64,
+  64
+ ],
+ "wall_seconds": 55.1,
+ "best_validation_reward": -39.9305106,
+ "last_train_episode_reward_mean": -38.64367297,
+ "model_dir": "models\\phase5_corrected\\ppo_forecast_ts33"
+}

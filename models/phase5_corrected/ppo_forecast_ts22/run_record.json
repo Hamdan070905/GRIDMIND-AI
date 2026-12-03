@@ -1,0 +1,28 @@
+{
+ "run_id": "ppo_forecast_ts22",
+ "variant": "ppo_forecast",
+ "train_seed": 22,
+ "validation_seeds": [
+  5000,
+  5001,
+  5002,
+  5003,
+  5004
+ ],
+ "timesteps": 200000,
+ "n_envs": 4,
+ "device": "cpu",
+ "lr": 0.0003,
+ "n_steps": 512,
+ "batch_size": 256,
+ "gamma": 0.99,
+ "ent_coef": 0.005,
+ "net": [
+  64,
+  64
+ ],
+ "wall_seconds": 55.6,
+ "best_validation_reward": -43.3400944,
+ "last_train_episode_reward_mean": -38.41227147,
+ "model_dir": "models\\phase5_corrected\\ppo_forecast_ts22"
+}

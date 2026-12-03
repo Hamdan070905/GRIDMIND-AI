@@ -1,0 +1,13 @@
+target,model,samples,mae,rmse,r2,mape_pct
+demand,xgboost_bounded,3360,7.2294,9.2325,0.9349,3.33
+demand,xgboost_raw,3360,7.2294,9.2325,0.9349,3.33
+demand,persistence_24h,3360,13.3915,17.3146,0.7711,6.21
+solar,xgboost_bounded,3360,13.1785,25.3605,0.9544,
+solar,xgboost_raw,3360,11.644,22.513,0.9641,
+solar,persistence_24h,3360,28.2171,55.6922,0.7801,
+wind,xgboost_bounded,3360,20.4921,32.0961,0.8457,
+wind,xgboost_raw,3360,19.5534,31.2453,0.8538,
+wind,persistence_24h,3360,75.3446,112.4854,-0.895,
+price,xgboost_bounded,3360,0.0066,0.0091,0.9851,4.09
+price,xgboost_raw,3360,0.0066,0.0091,0.9851,4.09
+price,persistence_24h,3360,0.0094,0.0128,0.9708,5.83

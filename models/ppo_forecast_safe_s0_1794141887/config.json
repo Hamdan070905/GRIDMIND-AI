@@ -1,0 +1,1 @@
+{"run_id": "ppo_forecast_safe_s0_1794141887", "variant": "ppo_forecast_safe", "timesteps": 512, "seed": 0, "lr": 0.0003, "n_steps": 256, "batch_size": 64, "gamma": 0.99, "ent_coef": 0.0, "net": [64, 64]}

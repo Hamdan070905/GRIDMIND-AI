@@ -1,0 +1,42 @@
+{
+  "run_id": "ppo_forecast_safe_ts22",
+  "variant": "ppo_forecast_safe",
+  "train_seed": 22,
+  "validation_seeds": [
+    5000,
+    5001,
+    5002,
+    5003,
+    5004
+  ],
+  "timesteps_target": 1000000,
+  "timesteps_completed": 1001472,
+  "status": "COMPLETED",
+  "n_envs": 4,
+  "device": "cpu",
+  "lr": 0.0003,
+  "n_steps": 512,
+  "batch_size": 256,
+  "gamma": 0.99,
+  "ent_coef": 0.005,
+  "net": [
+    64,
+    64
+  ],
+  "norm_obs": true,
+  "norm_reward": false,
+  "wall_seconds": 339.5,
+  "best_validation_reward": -38.208974,
+  "last_train_episode_reward_mean": -33.77176533,
+  "model_dir": "models\\phase5b\\ppo_forecast_safe_ts22",
+  "diagnostics": {
+    "inactive_battery_rate": 0.026975292369631903,
+    "saturated_battery_rate": 0.5042657208588958,
+    "battery_action_mean": 0.11621486987146779,
+    "battery_action_std": 1.316530362798993,
+    "flex_action_mean": 1.0860449765844085,
+    "flex_action_std": 1.160449205098727,
+    "collapse_detected": false,
+    "collapse_reasons": []
+  }
+}

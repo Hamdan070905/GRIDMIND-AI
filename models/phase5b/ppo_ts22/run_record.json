@@ -1,0 +1,42 @@
+{
+  "run_id": "ppo_ts22",
+  "variant": "ppo",
+  "train_seed": 22,
+  "validation_seeds": [
+    5000,
+    5001,
+    5002,
+    5003,
+    5004
+  ],
+  "timesteps_target": 1000000,
+  "timesteps_completed": 1001472,
+  "status": "COMPLETED",
+  "n_envs": 4,
+  "device": "cpu",
+  "lr": 0.0003,
+  "n_steps": 512,
+  "batch_size": 256,
+  "gamma": 0.99,
+  "ent_coef": 0.005,
+  "net": [
+    64,
+    64
+  ],
+  "norm_obs": true,
+  "norm_reward": false,
+  "wall_seconds": 327.3,
+  "best_validation_reward": -39.2446296,
+  "last_train_episode_reward_mean": -34.22152202,
+  "model_dir": "models\\phase5b\\ppo_ts22",
+  "diagnostics": {
+    "inactive_battery_rate": 0.02055674047801636,
+    "saturated_battery_rate": 0.6027966832822086,
+    "battery_action_mean": 0.3547858070433407,
+    "battery_action_std": 1.494801237798965,
+    "flex_action_mean": 1.359238634238584,
+    "flex_action_std": 1.0396059238360227,
+    "collapse_detected": false,
+    "collapse_reasons": []
+  }
+}

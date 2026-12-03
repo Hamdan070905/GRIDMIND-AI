@@ -1,0 +1,17 @@
+{
+  "n_test_weeks": 20,
+  "mean_diff_cost_usd": 23.58844370595689,
+  "std_diff_cost_usd": 11.258973613827393,
+  "ci95_cost_usd": [
+    18.653980955907567,
+    28.522906456006215
+  ],
+  "t_statistic": 9.36947992224956,
+  "p_value_parametric": 1.486782101146101e-08,
+  "wilcoxon_statistic": 0.0,
+  "wilcoxon_p_value": 1.9073486328125e-06,
+  "cohen_d": 2.095079401996946,
+  "xgb_wins": 0,
+  "p5b_wins": 20,
+  "ties": 0
+}
