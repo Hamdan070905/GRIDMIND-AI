@@ -1,4 +1,4 @@
-# GridMind AI (Phases 1-4 delivered)
+# GridMind AI 
 Smart-grid digital twin + PPO energy management. See docs/PHASE_COMPLETION.md for exact verified status.
 
 ## Run (Windows PowerShell, from D:\GRIDMIND-AI)
